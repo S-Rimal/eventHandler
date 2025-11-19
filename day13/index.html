@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="button1" style="cursor: pointer;">clickme</p>
+    <script>
+        const Element1=document.getElementById("button1")
+        Element1.addEventListener("click",zoom)
+        function zoom(){
+            Element1.style.background="red"
+            Element1.style.fontSize="100px"
+            console.log("zoom function")
+        }
+    </script>
+</body>
+</html>
